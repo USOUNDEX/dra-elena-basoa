@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7faf8" />
+  <meta name="description" content="Dra. Elena Basoa Cigliutti · Médico hematólogo. Un espacio de atención cercana, escucha y cuidado integral." />
+  <title>Dra. Elena Basoa Cigliutti | Hematología</title>
+  <style>
+    :root { --deep:#1d5558; --teal:#438f90; --aqua:#83c6c0; --pale:#e7f3ef; --cream:#f9faf6; --ink:#243f41; --muted:#637676; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--cream); color:var(--ink); font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+    .shell { max-width:1140px; margin:auto; padding:0 30px; }
+    header { position:relative; z-index:2; }
+    .nav { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:28px 0; }
+    .brand { text-decoration:none; color:var(--deep); font-family: Georgia,serif; font-size:22px; line-height:1.2; }
+    .brand small { display:block; font:600 10px/1.7 ui-sans-serif,system-ui,sans-serif; letter-spacing:.27em; text-transform:uppercase; color:var(--teal); margin-top:7px; }
+    .nav-note { color:var(--muted); font-size:13px; letter-spacing:.03em; }
+    .hero { position:relative; overflow:hidden; min-height:620px; display:flex; align-items:center; padding:72px 0 115px; isolation:isolate; }
+    .hero:before { content:''; position:absolute; inset:0 0 auto auto; width:53%; height:100%; background:linear-gradient(135deg,#e0f0e9,#cde9e3 68%,#a9d5cf); border-radius:45% 0 0 52%; transform:translate(12%, -7%) rotate(-5deg); z-index:-1; }
+    .hero:after { content:''; width:520px; height:520px; border:1px solid #ffffff99; position:absolute; right:-155px; top:50px; border-radius:50%; box-shadow:0 0 0 55px #ffffff20, 0 0 0 115px #ffffff21; z-index:-1; }
+    .hero-content { width:min(680px,72%); }
+    .eyebrow { color:var(--teal); font-size:12px; text-transform:uppercase; letter-spacing:.23em; font-weight:750; }
+    h1 { font-family:Georgia,'Times New Roman',serif; font-weight:400; color:var(--deep); font-size:clamp(48px,6vw,78px); letter-spacing:-.045em; line-height:1.07; margin:22px 0; }
+    h1 em { font-weight:400; color:var(--teal); }
+    .lead { font:400 clamp(19px,2.2vw,24px)/1.55 Georgia,serif; max-width:575px; color:#4c6869; }
+    .copy { color:var(--muted); font-size:16px; line-height:1.9; max-width:560px; margin:24px 0 34px; }
+    .cta { display:inline-flex; align-items:center; gap:11px; background:var(--deep); color:white; text-decoration:none; padding:16px 25px; border-radius:99px; font-size:14px; font-weight:700; box-shadow:0 12px 25px #1d55581e; transition:transform .2s, background .2s; }
+    .cta:hover { transform:translateY(-2px); background:#287174; }
+    .cta svg { width:19px; height:19px; }
+    .cta-disabled { display:inline-flex; color:#567674; background:#e5f0eb; padding:15px 22px; border-radius:99px; font-size:14px; font-weight:650; }
+    .note { font-size:12px; color:var(--muted); margin-top:14px; }
+    .wave { position:absolute; left:0; bottom:-2px; width:100%; height:110px; }
+    .about { background:white; padding:84px 0 90px; text-align:center; }
+    .about h2 { font:400 clamp(31px,4vw,43px)/1.2 Georgia,serif; color:var(--deep); margin:14px 0 18px; }
+    .about p { font-size:17px; line-height:1.95; max-width:700px; margin:0 auto; color:var(--muted); }
+    .ornament { width:48px; height:2px; background:var(--aqua); margin:27px auto; border-radius:2px; }
+    .footer { background:#f4f8f5; padding:29px 0; }
+    .footer .shell { display:flex; flex-wrap:wrap; gap:12px; justify-content:space-between; color:var(--muted); font-size:12px; }
+    @media(max-width:760px) { .shell {padding:0 23px;} .nav {padding:21px 0;} .brand {font-size:18px;} .nav-note {font-size:11px;} .hero {min-height:670px; padding:64px 0 130px; align-items:flex-start;} .hero:before {width:96%;height:75%;top:35%;transform:translate(43%,5%) rotate(-14deg);opacity:.7;} .hero-content {width:100%;} h1 {font-size:clamp(45px,11vw,65px);} .lead {font-size:20px;} .copy {font-size:15px;} .about {padding:62px 0 65px;} .footer .shell {display:block;} }
+  </style>
+</head>
+<body>
+<header class="shell">
+  <nav class="nav" aria-label="Navegación principal">
+    <a class="brand" href="#inicio">Dra. Elena Basoa Cigliutti<small>Médico hematólogo</small></a>
+    <span class="nav-note">Salud integral</span>
+  </nav>
+</header>
+<main>
+  <section id="inicio" class="hero">
+    <div class="shell" style="width:100%">
+      <div class="hero-content">
+        <span class="eyebrow">Hematología · Salud integral</span>
+        <h1>Una atención que <em>escucha,</em> acompaña y cuida.</h1>
+        <p class="lead">Dra. Elena Basoa Cigliutti</p>
+        <p class="copy">Cada persona merece sentirse escuchada y acompañada. Un espacio de atención médica cercana, con amabilidad, respeto y dedicación.</p>
+        <!-- WhatsApp oficial para solicitudes de hora. -->
+        <a id="whatsapp-link" class="cta" href="#" target="_blank" rel="noopener noreferrer" hidden>
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.3 11.7a8.3 8.3 0 0 1-12.4 7.2L3 20l1.2-4.7a8.3 8.3 0 1 1 16.1-3.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.1 8.1c.1-.3.3-.5.6-.5h.7l1 2.4-.7 1c.6 1.2 1.6 2.1 2.8 2.7l1-.7 2.4 1c0 .7-.4 1.3-1.1 1.6-2.7.8-7.5-3.9-7.4-6.4.1-.5.3-.8.7-1.1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
+          Reservar hora por WhatsApp
+        </a>
+        <span id="whatsapp-pending" class="cta-disabled">Reservas por WhatsApp próximamente</span>
+        <p class="note">Atención y reservas mediante coordinación previa.</p>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 130" preserveAspectRatio="none" aria-hidden="true"><path d="M0 45 C230 115 440 0 730 57 S1210 130 1440 33 V130 H0Z" fill="#fff"/><path d="M0 37 C260 105 400 8 770 55 S1240 123 1440 28" fill="none" stroke="#a6dcd5" stroke-width="9" opacity=".55"/></svg>
+  </section>
+  <section class="about" aria-labelledby="about-title">
+    <div class="shell">
+      <span class="eyebrow">Un enfoque humano</span>
+      <h2 id="about-title">Ciencia y cercanía, en cada encuentro.</h2>
+      <div class="ornament"></div>
+      <p>La atención en salud también comienza por la confianza. La Dra. Elena Basoa Cigliutti busca ofrecer un espacio donde cada consulta sea una oportunidad para escuchar con atención, explicar con claridad y acompañar con empatía.</p>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="shell"><span>© <span id="year"></span> Dra. Elena Basoa Cigliutti</span><span>Hematología · Salud integral</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const whatsappNumber = '56954920464';
+  if (/^\d{10,15}$/.test(whatsappNumber)) {
+    const link = document.getElementById('whatsapp-link');
+    link.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Hola, quisiera consultar por una hora de atención con la Dra. Elena Basoa.')}`;
+    link.hidden = false;
+    document.getElementById('whatsapp-pending').hidden = true;
+  }
+</script>
+</body>
+</html>
