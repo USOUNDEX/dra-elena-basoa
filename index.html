@@ -61,7 +61,7 @@
           <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20.3 11.7a8.3 8.3 0 0 1-12.4 7.2L3 20l1.2-4.7a8.3 8.3 0 1 1 16.1-3.6Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.1 8.1c.1-.3.3-.5.6-.5h.7l1 2.4-.7 1c.6 1.2 1.6 2.1 2.8 2.7l1-.7 2.4 1c0 .7-.4 1.3-1.1 1.6-2.7.8-7.5-3.9-7.4-6.4.1-.5.3-.8.7-1.1Z" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round"/></svg>
           Reservar hora por WhatsApp
         </a>
-        <span id="whatsapp-pending" class="cta-disabled">Reservas por WhatsApp próximamente</span>
+        
         <p class="note">Atención y reservas mediante coordinación previa.</p>
       </div>
     </div>
@@ -84,7 +84,7 @@
     const link = document.getElementById('whatsapp-link');
     link.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent('Hola, quisiera consultar por una hora de atención con la Dra. Elena Basoa.')}`;
     link.hidden = false;
-    document.getElementById('whatsapp-pending').hidden = true;
+    
   }
 </script>
 </body>
